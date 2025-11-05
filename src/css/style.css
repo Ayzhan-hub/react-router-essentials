@@ -1,0 +1,48 @@
+@import url("./reset.css");
+
+body {
+  font-family: "Jost", sans-serif;
+}
+
+.container {
+  width: 1080px;
+  margin: 80px auto;
+}
+
+.header {
+  padding: 24px 0;
+  background: #232323;
+  color: #fff;
+}
+
+.nav {
+  width: 1080px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 48px;
+}
+
+.link {
+  color: #fff;
+  font-weight: 500;
+  font-size: 18px;
+  transition: 0.2s ease;
+}
+
+.link:hover {
+  color: #dfdfdf;
+}
+
+.title {
+  font-size: 36px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.text {
+  margin-top: 24px;
+  font-size: 20px;
+  font-weight: 300;
+}
